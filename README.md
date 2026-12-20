@@ -1,31 +1,19 @@
+# Taj Aldeen Alsbri
+### Software Developer | Web Developer | AI Enthusiast | Technical Support Engineer
 
-<h1 align="center">Taj Aldeen Alsbri</h1>
-
-<h3 align="center">
-Software Developer | AI Enthusiast | Technical Support Engineer
-</h3>
-
-<p align="center">
-  <i>Building meaningful technology through creativity, analysis, and innovation.</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/engtajaldeenalsbri-jpg">
-    <img src="https://komarev.com/ghpvc/?username=engtajaldeenalsbri-jpg&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-</p>
+Building innovative digital solutions through software engineering, artificial intelligence, analytical thinking, and collaboration.
 
 ---
 
-## 👨‍💻 Professional Summary
+## 👨‍💻 Professional Profile
 
-Computer Science student and technology enthusiast with a strong interest in software development, artificial intelligence, and digital innovation.
+Computer Science student at the University of Baghdad, passionate about software development, web technologies, artificial intelligence, and innovative technology solutions.
 
-Combining technical expertise with analytical thinking, problem-solving, and communication skills to develop practical solutions and improve business processes.
+Experienced in developing web applications, working with databases, building AI-powered projects, and providing technical support for business systems.
 
-Experienced in technical support, database management, system configuration, and troubleshooting business software. Passionate about learning new technologies and transforming ideas into impactful digital products.
+Combines technical knowledge with analytical thinking, problem-solving, leadership, communication, negotiation, and teamwork skills.
 
----
+Actively participates in technology events, university competitions, and hackathons, transforming ideas into practical solutions that address real-world challenges.
 
 ## 🎓 Education
 
@@ -33,9 +21,7 @@ Experienced in technical support, database management, system configuration, and
 College of Science – Department of Computer Science
 
 - Bachelor's Degree in Computer Science
-- Currently in the Second Year
-
----
+- Second-Year Student
 
 ## 💼 Professional Experience
 
@@ -44,24 +30,24 @@ College of Science – Department of Computer Science
 
 *Remote | 2025 – Present*
 
-Working in technical support and business systems, combining technical troubleshooting with analytical thinking and customer-oriented problem-solving.
-
-**Key Responsibilities:**
-
-- Providing technical support for business and accounting systems.
-- Troubleshooting software, database, and connectivity issues.
-- Working with Nomo-Pro accounting and management systems.
+- Providing technical support for accounting and business management systems.
+- Working with Nomo-Pro accounting software.
 - Managing and troubleshooting MySQL databases.
 - Installing, configuring, and maintaining software systems.
 - Resolving issues related to sales, invoices, inventory, and user permissions.
-- Diagnosing synchronization and system integration problems.
+- Troubleshooting synchronization, connectivity, and integration problems.
 - Providing remote technical assistance using AnyDesk.
-- Analyzing problems and communicating effective solutions to clients.
-- Supporting business operations through technical and analytical problem-solving.
-
----
+- Analyzing technical problems and communicating effective solutions to clients.
 
 ## 🛠️ Technical Skills
+
+### Web Development
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- Frontend Development
+- Backend Development
 
 ### Programming Languages
 - C++
@@ -82,51 +68,84 @@ Working in technical support and business systems, combining technical troublesh
 - SQLite
 - Supabase
 
-### Development Tools
+### Tools & Platforms
 - Git & GitHub
 - Visual Studio
 - Visual Studio Code
 - AnyDesk
 
-### Other Technical Skills
+### Specialized Technologies
+- Artificial Intelligence Integration
+- Satellite Data Analysis
+- Geographic Information Systems (GIS)
+- Remote Sensing
 - Database Management
-- Software Installation & Configuration
-- Technical Troubleshooting
-- System Administration
 - API Integration
-- Problem Analysis
-
----
 
 ## 🧠 Professional Skills
 
 - Analytical & Logical Thinking
-- Problem-Solving
+- Technical Problem-Solving
+- Team Leadership
 - Technical Communication
 - Customer Relationship Management
 - Negotiation & Persuasion
 - Critical Thinking
-- Team Collaboration
-- Adaptability & Continuous Learning
+- Collaboration & Teamwork
+- Project Management
+- Continuous Learning
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌌 Balqis Yemen Platform
-An intelligent platform focused on analyzing light pollution and identifying suitable astronomical observation locations.
+### 🌌 Light Sky – Balqis Yemen Platform
+An intelligent platform designed to identify suitable astronomical observation locations through interactive maps, light pollution analysis, and NASA satellite data.
 
-**Technologies:** Python, FastAPI, GIS, Satellite Data, Remote Sensing, AI.
+**Key Features:**
+- Light pollution analysis.
+- Interactive geographical maps.
+- Satellite data integration.
+- Astronomical observation site assessment.
+
+**Achievement:** 4th Place – International Astronomical Union Hackathon.
+
+**Technologies:** Python, FastAPI, GIS, NASA Satellite Data, Remote Sensing, AI.
 
 ### 🌱 GreenMind
-An AI-powered plant intelligence platform designed to diagnose plant diseases, monitor plant health, and improve plant care.
+An AI-powered web platform designed to analyze and diagnose plant health, identify potential problems, and provide intelligent recommendations for plant care.
 
-**Technologies:** JavaScript, Node.js, Express.js, AI, Supabase.
+**Key Features:**
+- AI-powered plant diagnosis.
+- Plant health analysis.
+- Intelligent recommendations.
+- Web-based user experience.
+
+**Achievement:** 2nd Place – University Department Competition (First-Year University Stage).
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js, AI.
+
+### 🌾 Green Iraq
+An agricultural technology project developed for analyzing soil salinity levels using satellite imagery and artificial intelligence.
+
+**Key Features:**
+- Soil salinity assessment.
+- Satellite imagery analysis.
+- AI-assisted agricultural monitoring.
+
+**Achievement:** Very Good Rating – National University Championship, Iraq (NURAI), Agricultural Sector.
+
+**Technologies:** AI, Satellite Data, Remote Sensing, Data Analysis.
+
+### 🌍 Methane Gas Detection
+A project developed for Green Code Hackathon, focusing on estimating methane gas concentrations in the atmosphere and identifying potential gas leakage locations.
+
+**Focus Areas:** Environmental Monitoring, AI, Data Analysis, Remote Sensing.
 
 ### 💻 LEROVA
-A collaborative technology initiative focused on building digital products and innovative solutions.
+A collaborative technology initiative focused on developing digital products and innovative software solutions.
 
-**Focus:** Web Development, UI/UX, Digital Innovation.
+**Focus Areas:** Web Development, UI/UX, Digital Innovation.
 
 ### 📱 Betakati
 A Flutter-based digital business card application that brings professional contact information and social links together.
@@ -140,13 +159,35 @@ An interactive matching game developed to deliver an engaging and simple gaming 
 
 ---
 
+## 🏆 Competitions & Hackathons
+
+- **International Astronomical Union Hackathon:** 4th Place with Light Sky.
+- **University Department Competition:** 2nd Place with GreenMind.
+- **National University Championship – Iraq (NURAI):** Very Good Rating with Green Iraq in the Agricultural Sector.
+- **Green Code Hackathon:** Participant with a methane gas detection and leakage localization project.
+
+## 🎤 Events & Volunteering
+
+### Naqsh Conference
+**Volunteer – Technology & Visuals Officer**
+
+Contributed to managing technical requirements and visual presentation systems during the conference.
+
+### Hack4Dev Iraq
+**Technical Support Team Leader**
+
+Led the technical support team and contributed to coordinating technical operations and supporting event activities.
+
+---
+
 ## 🎯 Areas of Interest
 
 - Artificial Intelligence & Machine Learning
+- Web Development
 - Software Engineering
-- Full-Stack Development
-- Database Systems
-- Geographic Information Systems (GIS)
+- Environmental Technology
+- Satellite Data & Remote Sensing
+- Geographic Information Systems
 - Digital Transformation
 - Innovative Technology Solutions
 
@@ -163,11 +204,9 @@ An interactive matching game developed to deliver an engaging and simple gaming 
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/engtajaldeenalsbri-jpg">GitHub</a> •
-  <a href="https://www.linkedin.com/">LinkedIn</a> •
-  <a href="https://www.facebook.com/">Facebook</a>
-</p>
+- **GitHub:** https://github.com/engtajaldeenalsbri-jpg
+- **LinkedIn:** https://www.linkedin.com/in/taj-aldeen-alsbri-077977398
+- **Facebook:** https://www.facebook.com/share/1CdwEZb8e1/
 
 ---
 
